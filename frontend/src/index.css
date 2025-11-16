@@ -1,0 +1,35 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    letter-spacing: -0.01em;
+    font-feature-settings: 'rlig' 1, 'calt' 1, 'ss01' 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .gradient-primary {
+    @apply bg-gradient-to-r from-indigo-600 to-violet-600;
+  }
+
+  .gradient-glass {
+    @apply bg-white/70 backdrop-blur-lg border border-white/30;
+  }
+
+  .card-elevation {
+    @apply shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300;
+  }
+
+  .btn-base {
+    @apply font-semibold rounded-lg transition-all duration-200 cursor-pointer outline-none;
+  }
+}
